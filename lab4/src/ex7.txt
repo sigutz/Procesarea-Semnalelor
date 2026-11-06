@@ -1,0 +1,7 @@
+P_semnal = 90 dB
+SNR_db = 80 dB
+-----------|--
+P_zgomot = ?
+-----------||-
+
+SNR_db = P_semnal - P_zgomot => P_zgomot = 90 dB - 80 dB = 10 dB
